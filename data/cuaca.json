@@ -1,18 +1,7 @@
 {
- "dikemaskini": "2026-12-06T15:48:41+08:00",
+ "dikemaskini": "2026-12-07T01:15:23+08:00",
  "sumber": "MET Malaysia melalui data.gov.my",
  "ramalan": [
-  {
-   "tarikh": "2026-12-06",
-   "hari": "Ahad",
-   "ringkasan": "Ribut petir",
-   "ringkasan_bila": "Sepanjang hari",
-   "pagi": "Ribut petir",
-   "petang": "Ribut petir",
-   "malam": "Hujan",
-   "suhu_min": 23,
-   "suhu_maks": 33
-  },
   {
    "tarikh": "2026-12-07",
    "hari": "Isnin",
