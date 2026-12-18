@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-18T14:45:24+08:00",
+ "dikemaskini": "2026-12-18T22:01:10+08:00",
  "sumber": "MET Malaysia melalui data.gov.my",
  "ramalan": [
   {
@@ -9,7 +9,7 @@
    "ringkasan_bila": "Petang dan malam",
    "pagi": "Tiada hujan",
    "petang": "Ribut petir",
-   "malam": "Hujan",
+   "malam": "Ribut petir",
    "suhu_min": 23,
    "suhu_maks": 33
   },
