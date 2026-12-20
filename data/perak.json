@@ -1,11 +1,18 @@
 {
- "dikemaskini": "2026-12-20T09:00:00+08:00",
+ "dikemaskini": "2026-12-20T14:00:00+08:00",
  "sumber": "APIMS, Jabatan Alam Sekitar",
  "stesen": [
   {
    "nama": "Tasek Ipoh",
    "id": "CA11A",
-   "ipu": 39,
+   "ipu": 40,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "nama": "Tanjung Malim",
+   "id": "CA14A",
+   "ipu": 36,
    "kategori": "Baik",
    "pencemar": "PM2.5"
   },
@@ -17,22 +24,15 @@
    "pencemar": "PM2.5"
   },
   {
-   "nama": "Tanjung Malim",
-   "id": "CA14A",
-   "ipu": 34,
+   "nama": "Taiping",
+   "id": "CA10A",
+   "ipu": 30,
    "kategori": "Baik",
    "pencemar": "PM2.5"
   },
   {
    "nama": "Seri Manjung",
    "id": "CA13A",
-   "ipu": 29,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "nama": "Taiping",
-   "id": "CA10A",
    "ipu": 28,
    "kategori": "Baik",
    "pencemar": "PM2.5"
