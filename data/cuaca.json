@@ -1,18 +1,7 @@
 {
- "dikemaskini": "2026-12-23T18:25:59+08:00",
+ "dikemaskini": "2026-12-24T01:57:29+08:00",
  "sumber": "MET Malaysia melalui data.gov.my",
  "ramalan": [
-  {
-   "tarikh": "2026-12-23",
-   "hari": "Rabu",
-   "ringkasan": "Ribut petir",
-   "ringkasan_bila": "Sepanjang hari",
-   "pagi": "Hujan",
-   "petang": "Ribut petir",
-   "malam": "Hujan",
-   "suhu_min": 23,
-   "suhu_maks": 33
-  },
   {
    "tarikh": "2026-12-24",
    "hari": "Khamis",
