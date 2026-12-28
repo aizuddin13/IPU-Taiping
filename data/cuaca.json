@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-28T10:56:18+08:00",
+ "dikemaskini": "2026-12-28T19:52:24+08:00",
  "sumber": "MET Malaysia melalui data.gov.my",
  "ramalan": [
   {
@@ -9,7 +9,7 @@
    "ringkasan_bila": "Petang dan malam",
    "pagi": "Tiada hujan",
    "petang": "Ribut petir",
-   "malam": "Hujan",
+   "malam": "Ribut petir",
    "suhu_min": 23,
    "suhu_maks": 33
   },
@@ -17,10 +17,10 @@
    "tarikh": "2026-12-29",
    "hari": "Selasa",
    "ringkasan": "Ribut petir",
-   "ringkasan_bila": "Petang dan malam",
-   "pagi": "Tiada hujan",
+   "ringkasan_bila": "Sepanjang hari",
+   "pagi": "Hujan",
    "petang": "Ribut petir",
-   "malam": "Hujan",
+   "malam": "Ribut petir",
    "suhu_min": 23,
    "suhu_maks": 33
   },
@@ -28,10 +28,10 @@
    "tarikh": "2026-12-30",
    "hari": "Rabu",
    "ringkasan": "Ribut petir",
-   "ringkasan_bila": "Petang dan malam",
-   "pagi": "Tiada hujan",
+   "ringkasan_bila": "Sepanjang hari",
+   "pagi": "Hujan",
    "petang": "Ribut petir",
-   "malam": "Hujan",
+   "malam": "Ribut petir",
    "suhu_min": 23,
    "suhu_maks": 33
   },
@@ -39,8 +39,8 @@
    "tarikh": "2026-12-31",
    "hari": "Khamis",
    "ringkasan": "Ribut petir",
-   "ringkasan_bila": "Petang dan malam",
-   "pagi": "Tiada hujan",
+   "ringkasan_bila": "Sepanjang hari",
+   "pagi": "Hujan",
    "petang": "Ribut petir",
    "malam": "Hujan",
    "suhu_min": 23,
@@ -60,21 +60,21 @@
   {
    "tarikh": "2027-01-02",
    "hari": "Sabtu",
-   "ringkasan": "Ribut petir",
-   "ringkasan_bila": "Petang dan malam",
+   "ringkasan": "Tiada hujan",
+   "ringkasan_bila": "Sepanjang hari",
    "pagi": "Tiada hujan",
-   "petang": "Ribut petir",
-   "malam": "Hujan",
+   "petang": "Tiada hujan",
+   "malam": "Tiada hujan",
    "suhu_min": 23,
    "suhu_maks": 33
   },
   {
    "tarikh": "2027-01-03",
    "hari": "Ahad",
-   "ringkasan": "Ribut petir",
-   "ringkasan_bila": "Petang dan malam",
+   "ringkasan": "Hujan",
+   "ringkasan_bila": "Malam",
    "pagi": "Tiada hujan",
-   "petang": "Ribut petir",
+   "petang": "Tiada hujan",
    "malam": "Hujan",
    "suhu_min": 23,
    "suhu_maks": 33
