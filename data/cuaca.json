@@ -1,15 +1,15 @@
 {
- "dikemaskini": "2027-01-02T09:17:39+08:00",
+ "dikemaskini": "2027-01-02T15:50:55+08:00",
  "sumber": "MET Malaysia melalui data.gov.my",
  "ramalan": [
   {
    "tarikh": "2027-01-02",
    "hari": "Sabtu",
    "ringkasan": "Ribut petir",
-   "ringkasan_bila": "Petang dan malam",
+   "ringkasan_bila": "Petang",
    "pagi": "Tiada hujan",
    "petang": "Ribut petir",
-   "malam": "Hujan",
+   "malam": "Tiada hujan",
    "suhu_min": 23,
    "suhu_maks": 33
   },
